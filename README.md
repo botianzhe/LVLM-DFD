@@ -29,7 +29,7 @@ Download the pre-trained checkpoints:
 
 ```bash
 
-Download our fine-tuned checkpoint from https://pan.baidu.com/s/1jPgpi-zluxeXGUAPrqJv0Q?pwd=iuy7
+Download our fine-tuned checkpoint from https://pan.baidu.com/s/1jPgpi-zluxeXGUAPrqJv0Q?pwd=iuy7 or https://huggingface.co/botianzhe/LVLM-DFD
 Place in: checkpoint/ckpt.pth
 ```
 
